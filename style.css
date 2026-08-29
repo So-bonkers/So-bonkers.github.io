@@ -242,17 +242,6 @@ nav {
 .clr-label { font-size: .7rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted2); min-width: 60px; }
 .clr-value { color: var(--text); font-weight: 500; }
 
-/* ── ECHOFORGE BANNER ── */
-.daw-banner {
-  background: var(--surface);
-  border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
-  padding: 3rem 6%; display: flex;
-  align-items: center; justify-content: space-between; gap: 2rem; flex-wrap: wrap;
-}
-.daw-banner-eyebrow { font-size: .7rem; letter-spacing: .15em; text-transform: uppercase; color: var(--gold); margin-bottom: .5rem; }
-.daw-banner-title { font-family: 'Playfair Display', serif; font-size: 1.5rem; color: var(--ink); margin-bottom: .4rem; }
-.daw-banner-sub { font-size: .85rem; color: var(--muted); }
-
 /* ── FOOTER ── */
 footer {
   border-top: 1px solid var(--rule); padding: 2rem 6%;

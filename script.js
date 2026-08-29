@@ -21,7 +21,7 @@
   }, {threshold:.1});
   ['.tl-item','.pub-item','.project-card','.edu-item',
    '.section-header','.skills-table tr','.contact-inner > div',
-   '.contact-link-row','.daw-banner'].forEach(sel => {
+    '.contact-link-row'].forEach(sel => {
     document.querySelectorAll(sel).forEach((el,i) => {
       el.classList.add('reveal');
       el.style.transitionDelay = (i*.07)+'s';
