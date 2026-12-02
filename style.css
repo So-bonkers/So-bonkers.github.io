@@ -161,7 +161,10 @@ nav {
 .dz-progress progress::-webkit-progress-bar { background: var(--rule); }
 .dz-progress progress::-webkit-progress-value { background: var(--gold); }
 .dz-progress progress::-moz-progress-bar { background: var(--gold); }
-.dz-groups { display: grid; grid-template-columns: repeat(3,1fr); gap: 2rem; margin-bottom: 2rem; }
+.dz-groups { display: grid; grid-template-columns: repeat(2,1fr); gap: 1.75rem 2rem; margin-bottom: 2rem; }
+.dz-group.planned { grid-column: 1 / -1; }
+.dz-group.planned ul { display: flex; flex-wrap: wrap; gap: .5rem; }
+.dz-group.planned li { margin: 0; font-size: .78rem; color: var(--text); background: var(--paper); border: 1px solid var(--rule); border-radius: 4px; padding: .3rem .7rem; }
 .dz-status { font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); border-bottom: 2px solid var(--rule); padding-bottom: .5rem; margin-bottom: .75rem; }
 .dz-group.done .dz-status { color: var(--gold); border-color: var(--gold); }
 .dz-group.wip .dz-status { color: var(--ink); border-color: var(--muted); }
