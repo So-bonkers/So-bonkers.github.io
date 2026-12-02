@@ -20,7 +20,7 @@
     entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('visible'); obs.unobserve(e.target); }});
   }, {threshold:.1});
   ['.tl-item','.pub-item','.project-card','.edu-item',
-   '.section-header','.skills-table tr','.contact-inner > div',
+   '.section-header','.dz','.skills-table tr','.contact-inner > div',
     '.contact-link-row'].forEach(sel => {
     document.querySelectorAll(sel).forEach((el,i) => {
       el.classList.add('reveal');
